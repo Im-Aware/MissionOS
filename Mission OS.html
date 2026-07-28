@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <style>
+                @font-face {
+                    font-family:Mission;
+                    src: url(IMPOS50_.ttf);
+                }
+                @font-face {
+                    font-family:Typewriter;
+                    src: url(ELEGANT\ TYPEWRITER\ Regular.ttf);
+                }
+                 .line-break {
+                    height: 3pt;
+                    width: auto;
+                    background-color:white;
+                    margin-left: auto;
+                    margin-right: auto;
+                 }
+                body{
+                    background-image:url(Dots.jpg);
+                    font-family:'Courier New', Courier, monospace;
+                    color: white;
+                    text-align: center;
+                }
+                #reports{
+                    position: absolute;
+                    z-index: 9;
+                    background-color: black;
+                    color: white;
+                    text-align: center;
+                    border: 2px solid whitesmoke;
+                    padding-bottom: 2px;
+                }
+            
+                #mydiv{
+                    position: absolute;
+                    z-index: 9;
+                    background-color: black;
+                    color: white;
+                    text-align: center;
+                    border: 2px solid whitesmoke;
+                    padding-bottom: 2px;
+                }
+                #mydivheader{
+                    cursor: pointer;
+                    cursor: move;
+                    z-index: 10;
+                }
+                h1{
+                    font-family:Mission;
+                    
+                }
+                h2{
+                    text-align: center;
+                    font-size:medium;
+                }
+
+            </style>
+            
+        </head>
+        <body>
+            <details>
+                    <summary Style="text-align:left; font-family:Mission; color:rgba(255, 254, 254, 0.75)">YOUR MISSION: SHOULD YOU CHOOSE TO ACCEPT IT</summary>
+            <div id="mydiv"> 
+                    <img style="height:50pt; width: auto;" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGTydJKWFd2-T1wk5yBD_ldUOD-zgztsstoCMdQ9sPaQ&s=10" alt="Impossible Mission Force Logo">
+                    <br>
+                    <h1>IMPOSSIBLE MISSION FORCE</h1>
+                    <h2>Welcome back agent.</h2>
+                    <br>
+                    Local time:
+                    <p style="font-size:xx-large;" id="timeElement"></p> 
+                    <script src="Script.js"></script>  
+                    <div id="mydivheader"> - </div>
+                    </div>
+                </details>
+<!--App 1: Mission Log-->
+       <div id="reportsopen" style="padding-top: 20px; cursor:pointer;">
+    <div style="text-align: center; padding: 16px; filter: drop-shadow(0 0 8px black); width: fit-content">
+      <img src="Mission Log.png" style="width: 64px; height: 64px; border-radius: 16px;">
+      <p style="margin: 3px; color: #fff; ">Mission Reports</p>
+    </div>
+    </div>
+    
+      <div id="reports" style="display:none; margin-top: 2px;">
+                             <script src="Script.js"></script> 
+                    <p style="cursor: pointer; text-align: left;" id="reportsclose">-X-</p>
+
+                    <form id="Mission Reports" method="get" action="Mission OS.html">
+                        <h1 style="padding-bottom: 0px;">REPORT SUBMISSION</h1><br>
+                        <p>Mission Start and End date</p>
+                        <input style="color:black";  type="date" name="Mission Start">
+                        <input style="color:black"; type="date" name="Mission End">
+                        <br>
+                        <p>Team Members (include self)</p>
+                        <input type="text" name="Team Members (include self)" style="width:200pt; color:black";>
+                        <br>
+                        <p>Description of Events </p>
+                        <input type="text" name="Description of Events" style="width:250pt; height:auto; color:black";>
+                        <br>
+                        <p>
+                            <sub style="font-size: x-small;">*Submission doesn't record anywhere. You will lose what you wrote.*</sub>
+                            <br>
+                            <input type="submit" value="Submit to HQ">
+                        </p>
+                    </form>
+                    <div id="mydivheader"> - </div>
+                </div>
+<!---App 2-->
+
+      <script src="Script.js"></script>
+    
+  </div>
+ 
+            </body>
+    </html>
